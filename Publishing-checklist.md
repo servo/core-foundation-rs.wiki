@@ -24,4 +24,4 @@
   * for a version matching _0.x.y_, change it to _0.x.(y + 1)_
   * for a version matching _x.y.z_, change it to _x.y.(z + 1)_
 
-* Given crate with name `crate` and new version `x.y.z`, tag the new git revision with `[crate]-v[x.y.z`
+* Given crate with name `crate` and new version `x.y.z`, tag the new git revision with `[crate]-v[x.y.z]`
