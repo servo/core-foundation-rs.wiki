@@ -10,6 +10,7 @@
   * add new public types/modules -> _minor update_
   * remove public types/modules -> _major update_
   * modify public fields/members of public types -> _major update_
+  * modify public API (change types of arguments or return value in any way) -> _major update_
   * perform a major version update of a dependency that is exposed in a public type/API -> _major update_
   * perform an explicit minor version update of a dependency that is exposed in a public type/API -> _major update_
   * modify private types/APIs/implementations -> _minor update_
