@@ -15,6 +15,7 @@
   * perform an explicit minor version update of a dependency that is exposed in a public type/API -> _major update_
   * modify private types/APIs/implementations -> _minor update_
   * remove private types/functions/methods -> _minor update_
+  * remove implementation from a public type of a public trait -> _major update_
 
 * If any changes yield a _major update_,:
   * for a version matching _0.x.y_, change it to _0.(x + 1).0_
